@@ -2,7 +2,7 @@
 $page_title = 'Dashboard Overview';
 require_once __DIR__ . '/includes/header.php';
 
-// 1. Core Summary Metrics
+// 1. Core Summary .Metrics.     
 $stmt = $pdo->query("SELECT COUNT(*) FROM medicines WHERE is_active = 1");
 $total_medicines = (int)$stmt->fetchColumn();
 
